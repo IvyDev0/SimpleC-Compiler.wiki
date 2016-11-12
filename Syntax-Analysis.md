@@ -6,4 +6,9 @@ Here's my present understanding of how it works in the first two steps:
 
 (AST - Abstract Syntax Tree; ST - Symbol Table)
 
+
+Here's my printed AST:
+
+![](https://cloud.githubusercontent.com/assets/16366840/20235786/6317ce1c-a8d7-11e6-8c68-40dd28025e54.png)
+
 In the following third step, semantic rules will be defined, and bison parser will use AST and ST to compute the semantic values. 
