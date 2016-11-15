@@ -260,8 +260,9 @@ So '.' here is just the pointer. It's clearly showned a reduce/shift conflict wh
 >
 > With this much information, you should be able to identify the token stream lead-ing up to the conflict.
 
-
-  
+   
+<br />
+<br />  
    
     
 
@@ -276,16 +277,11 @@ int inc()
 }
 ```
 
-
-
 ![](https://cloud.githubusercontent.com/assets/16366840/20235786/6317ce1c-a8d7-11e6-8c68-40dd28025e54.png)
-
-
 
 Now I'm working on error recovery, and then will move on the third step.
 
 In the following third step, semantic rules will be defined, and bison parser will use AST and ST to compute the semantic values. 
-
 
 
 
