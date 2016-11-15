@@ -56,10 +56,8 @@ RC          \}
 
 - productions
 
-1. First comes the definition part.
-   ​
-
-
+First comes the definition part.
+  
 
 *Program*: initial syntax unit
 
@@ -91,7 +89,7 @@ ExtDef -> Specifire FunDec Compst
 
 
 
-2. Then here are the contents of *Specifier*.
+Then here are the contents of *Specifier*.
 
 *StructSpecifier*: the basic form of a struct
 
@@ -111,7 +109,7 @@ Tag -> ID
 
 
 
-3. The contents of declarators.
+The contents of declarators.
 
 
 ```c
@@ -130,7 +128,7 @@ ParamDec -> Specifire VarDec
 
 
 
-4. The statement.
+The statement.
 
 ``` c
 Compst -> LC DefList StmtList RC // a block of code in a pair of brace
@@ -147,9 +145,7 @@ Stmt -> WHILE LP Exp RP Stmt
 ```
 
 
-
-
-5. Local Definitions & Expressions.
+Local Definitions & Expressions.
 ``` c
 DefList -> Def DefList
 DefList -> ε
@@ -186,14 +182,13 @@ Args -> Exp
 ```
 
 
-
-### Design The Parse Generator
+## Design The Parse Generator
 
 As for the preliminary implement,  the [Bison Lecture](http://web.eecs.utk.edu/~bvz/teaching/cs461Sp11/notes/bison/) is pretty helpful.
 
 The points I mainly worked on about bison are **conflict solution** and **error recovery**.
 
-##### About **conflict solution**:
+#### About **conflict solution**:
 
 Here's my associativity definitions in *parser.y*:
 
