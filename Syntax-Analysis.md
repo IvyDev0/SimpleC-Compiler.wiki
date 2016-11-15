@@ -261,8 +261,11 @@ So '.' here is just the pointer. It's clearly showned a reduce/shift conflict wh
 > With this much information, you should be able to identify the token stream lead-ing up to the conflict.
 
 
+  
+   
+    
 
-Here's a result of the printed AST of some code:
+Finally, here's a result of the printed AST of some code:
 
 ```CQL
 int inc()
