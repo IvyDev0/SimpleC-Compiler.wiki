@@ -57,7 +57,7 @@ RC          \}
 - productions
 
 First comes the definition part.
-  
+
 
 *Program*: initial syntax unit
 
@@ -72,7 +72,7 @@ ExtDefList -> ε
 
 *ExtDef*: a definition of a global variable / struct / function 
 
-*Specifire*: the type
+Specifier: the type
 
 *FunDec*: head of a function
 
@@ -82,8 +82,8 @@ ExtDefList -> ε
 
 ``` c
 ExtDef -> Specifire ExtDecList SEMI     
-ExtDef -> Specifire SEMI // especially for struct, also legal for int: ‘int;’
-ExtDef -> Specifire FunDec Compst   
+ExtDef -> Specifier SEMI // especially for struct, also legal for int: ‘int;’
+ExtDef -> Specifier FunDec Compst   
 ```
 
 
@@ -98,7 +98,7 @@ Specifier -> TYPE
 Specifier -> StructSpecifier
     
 StructSpecifier -> STRUCT OptTag LC DefList RC 
-StructSpecifier -> STRUCT 
+StructSpecifier -> STRUCT Tag
 
 OptTag -> ID 
 OptTag -> ε
@@ -260,11 +260,11 @@ So '.' here is just the pointer. It's clearly showned a reduce/shift conflict wh
 >
 > With this much information, you should be able to identify the token stream lead-ing up to the conflict.
 
-   
+
 <br />
 <br />  
-   
-    
+
+​    
 
 Finally, here's a result of the printed AST of some code:
 
